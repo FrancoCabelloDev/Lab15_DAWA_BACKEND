@@ -12,7 +12,9 @@ const app = express();
 const corsOptions = {
     origin: [
         'http://localhost:3000',      // Tu frontend local 
-        ''
+        'https://lab14-frontend-fcabello-git-main-francocabellodevs-projects.vercel.app',
+        'https://lab14-dawa-frontend.vercel.app', // Agrega también tu dominio principal de Vercel
+        /\.vercel\.app$/  // Permite todos los subdominios de Vercel
     ],
     methods: ['GET', 'POST', 'PUT', 'DELETE'],
     allowedHeaders: ['Content-Type', 'Authorization'],
